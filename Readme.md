@@ -6,7 +6,7 @@
 
 ![status](https://img.shields.io/badge/STATUS-Open_to_Work-cba6f7?style=flat-square&labelColor=11111b)
 ![mode](https://img.shields.io/badge/MODE-Remote_🌏-89b4fa?style=flat-square&labelColor=11111b)
-![cloud](https://img.shields.io/badge/Cloud_Engineer-in_transition-a6e3a1?style=flat-square&labelColor=11111b)
+![cloud](https://img.shields.io/badge/Cloud_Engineer-a6e3a1?style=flat-square&labelColor=11111b)
 ![currently](https://img.shields.io/badge/CURRENTLY-Fullstack_Engineer-f9e2af?style=flat-square&labelColor=11111b)
 <img src="https://komarev.com/ghpvc/?username=bimaadam&color=cba6f7&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views"/>
 
